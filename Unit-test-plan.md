@@ -12,15 +12,15 @@
 
 ### Describe min
 
-- it should return the first when two numbers are equal
-- it should return the first when the first is lesser than the second
-- it should return the second when the first is greater than the second
+- it should return 2 when numbers are 2 and 2
+- it should return 0 when numbers are 0 and 6
+- it should return -7 when numbers are -1 and -7
 
 ### Describe max
 
-- it should return the first when two numbers are equal
-- it should return the first when the first is greater than the second
-- it should return the second when the first is lesser than the second
+- it should return 2 when numbers are 2 and 2
+- it should return 6 when numbers are 0 and 6
+- it should return -1 when numbers are -1 and -7
 
 ### Describe head
 
@@ -36,8 +36,8 @@
 
 ### Describe mid
 
-- it should return a new array with the two middle elements of the original array when the array has an even number of elements
-- it returns the middle element of the array when the array has odd number of elements
+- it should return [4,7] when the array is [3,4,7,2]
+- it should return [4]  when the array is[3,4,7]
 - it should return null when the array is empty
 
 ### Describe total
@@ -66,7 +66,7 @@
 
 ### Describe merge
 
-- it should return another array when any of arrays are empty
+- it should return [2,8] when arrays are [2,8] and [] or [] and [2,8]
 - it should return null when both the arrays are empty
 - it should return [2,8,7,-3,1] when merging [2,7,1] and [8,-3]
 
